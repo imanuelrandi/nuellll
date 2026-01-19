@@ -1,6 +1,6 @@
 # Aplikasi game secret number
 
-secret_number = 777
+secret_number = 234
 guess_number = int(input("Masukan Tebak Angkat:"))
 
 while guess_number != secret_number:
